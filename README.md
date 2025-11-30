@@ -58,7 +58,9 @@ pip install -r requirements.txt
 
 ### Using the Web Interface
 
-python src/ui/app.py
+python src/ui/app.py  or  
+python -m streamlit run src/ui/app.py
+
 Access the application at \http://localhost:8501\
 
 ### Using the API
