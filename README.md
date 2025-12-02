@@ -5,6 +5,7 @@ Built with a focus on **accuracy**, **clarity**, and **real-world usability**.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue)
+![License](https://img.shields.io/badge/Credit%20%2B%20Permission%20Required-purple.svg)
 
 ## 🚀 Features
 
