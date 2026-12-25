@@ -104,9 +104,9 @@ This project is licensed under the Apache License - see the [LICENSE](LICENSE) f
 ###  Mini Project Team🌟
 
 Abhishek Bevinkatti  
-Arun Vannu
-Pranit Teradal
-Rohan Rajannavar
+Arun Vannu  
+Pranit Teradal  
+Rohan Rajannavar  
 
 CSE(Artificial Intelligence & Machine Leaarning)
 ---
