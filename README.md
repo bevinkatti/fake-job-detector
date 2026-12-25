@@ -101,13 +101,14 @@ Requests for money or fees
 
 This project is licensed under the Apache License - see the [LICENSE](LICENSE) file for details.
 
-###  Author🌟
+###  Mini Project Team🌟
 
-Abhishek Bevinkatti\
-Machine Learning & Cybersecurity Enthusiast
+Abhishek Bevinkatti  
+Arun Vannu
+Pranit Teradal
+Rohan Rajannavar
 
-
-🔗 Linkdin: https://linkdin.com/abhishekbevinkatti
+CSE(Artificial Intelligence & Machine Leaarning)
 ---
 
 **created to Protect Job Seekers Worldwide** 🌍
