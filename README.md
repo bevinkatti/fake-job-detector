@@ -104,7 +104,7 @@ This project is licensed under the Apache License - see the [LICENSE](LICENSE) f
 ###  Mini Project Team🌟
 
 Abhishek Bevinkatti  
-Arun Vannu  
+Arun Vannur  
 Pranit Teradal  
 Rohan Rajannavar  
 
